@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap');
+
+:root {
+  /* Color System */
+  --bg-primary: #07090e;      /* Ultra deep slate black */
+  --bg-secondary: #0f131c;    /* Card deep slate */
+  --bg-tertiary: #171d2b;     /* Card light slate / inputs */
+  
+  --accent-neon: #ccff00;      /* Electric Chartreuse (Primary) */
+  --accent-cyan: #00f3ff;      /* Laser Cyan (Secondary / Highlights) */
+  --accent-purple: #9d4edd;    /* Cyber Purple (Alerts / VIP) */
+  
+  --text-primary: #f8fafc;     /* Crisp white-grey */
+  --text-secondary: #94a3b8;   /* Cool grey text */
+  --text-muted: #64748b;       /* Darker grey text */
+  
+  --border-color: rgba(204, 255, 0, 0.15); /* Soft neon green border */
+  --glass-bg: rgba(15, 19, 28, 0.75);      /* Muted semi-transparent */
+  --glass-border: rgba(255, 255, 255, 0.08); /* Frosted border */
+  
+  /* Fonts */
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Glow Shadows */
+  --neon-glow-primary: 0 0 15px rgba(204, 255, 0, 0.4), 0 0 30px rgba(204, 255, 0, 0.2);
+  --neon-glow-cyan: 0 0 15px rgba(0, 243, 255, 0.4), 0 0 30px rgba(0, 243, 255, 0.2);
+  --box-shadow-premium: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+  
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Borders & Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}
+
+/* Base resets & styles that rely directly on variables */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-neon) var(--bg-primary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-neon);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}

@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Best Practices -->
+  <title>NewZone Fitness Club | Nairobi's Premier Gym & Strength Center</title>
+  <meta name="description" content="Discover NewZone Fitness Club in Nairobi, Kenya. State-of-the-art gym equipment, HIIT, Yoga, strength training, expert trainers, and direct M-Pesa membership booking. Build your ultimate fitness zone today!">
+  <meta name="keywords" content="NewZone Fitness, Gym in Nairobi, Fitness Center Kenya, M-Pesa Gym, Kilimani Gym, Westlands Gym, Best Gym Nairobi, Personal Trainer Kenya">
+  
+  <!-- CDNs: FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Floating Secret Admin Dashboard Demonstration Trigger -->
+  <button id="admin-toggle-badge" class="admin-badge-toggle" aria-label="Demo Admin Controls">
+    <span class="badge-indicator"></span>
+    <span>Admin Demo View</span>
+  </button>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <a href="#home" class="logo">
+      <span>NEW</span>ZONE
+    </a>
+    
+    <!-- Mobile Menu toggle icon -->
+    <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    
+    <nav id="navbar">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#trainers">Coaches</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <div class="nav-buttons">
+      <a href="#pricing" class="btn btn-outline-neon">Member Portal</a>
+      <a href="#pricing" class="btn btn-primary">Join Club</a>
+    </div>
+  </header>
+
+  <!-- ============================================== -->
+  <!-- MAIN CLIENT-FACING WEBSITE CONTENT -->
+  <!-- ============================================== -->
+  <div id="main-website-content">
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-badge">THE ELITE FITNESS STANDARD IN NAIROBI</span>
+        <h1>Build Your <span>Zone</span>.<br>Define Your Limits.</h1>
+        <p>Experience the ultimate fusion of state-of-the-art strength zones, heart-pumping HIIT studios, and world-class expert coaching in the heart of Nairobi. No excuses, only results.</p>
+        
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#pricing" class="btn btn-primary">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#classes" class="btn btn-secondary">Explore Live Classes</a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>24<span>/</span>7</h3>
+            <p>Club Access</p>
+          </div>
+          <div class="stat-item">
+            <h3>200<span>+</span></h3>
+            <p>Gym Assets</p>
+          </div>
+          <div class="stat-item">
+            <h3>100<span>%</span></h3>
+            <p>M-Pesa Checkout</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section with Local Realism -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="about-img-container">
+          <img src="assets/facility-zone.jpg" alt="NewZone Strength Zone" class="about-img">
+          <span class="about-badge">Kilimani & Westlands Locations</span>
+        </div>
+        <div class="about-content">
+          <span class="class-tag">Our Philosophy</span>
+          <h2 style="font-size: 2.2rem; margin-top: 1rem; text-transform: uppercase;">
+            Nairobi's Ultimate <span>Strength & Wellness</span> Hub
+          </h2>
+          <p style="margin-top: 1.5rem;">NewZone Fitness Club is not just a gym; it is a movement. Inspired by the resilience and endurance of Kenyan athletes, we have created a state-of-the-art playground equipped with premium international weight matrices, high-tech cardio rigs, and luxury recovery zones.</p>
+          <p>Whether you want to build lean mass, boost cardio endurance, or restore balance through Vinyasa Yoga, our tailored, high-energy environment is built to unlock your highest potential.</p>
+          
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+              <div class="feature-text">
+                <h4>Elite Strength Rigs</h4>
+                <p>Olympic lifting bars, custom racks, and premium dumbbells.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-heartbeat"></i></div>
+              <div class="feature-text">
+                <h4>Biometric Spin Studio</h4>
+                <p>Heart-rate monitored spinning with high-def visual stats.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-spa"></i></div>
+              <div class="feature-text">
+                <h4>Premium Steam & Sauna</h4>
+                <p>Dry sauna rooms and high-pressure steam recovery baths.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+              <div class="feature-text">
+                <h4>Direct M-Pesa Booking</h4>
+                <p>Register, renew, and pay instantly via Safaricom STK Push.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Class Scheduler Section -->
+    <section id="classes" style="background-color: #0b0f17;">
+      <div class="section-header">
+        <span class="class-tag" style="background: rgba(0, 243, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 243, 255, 0.2);">Weekly Schedule</span>
+        <h2 style="margin-top: 1rem;">Book A <span>Live Class</span> Today</h2>
+        <p>Check out our live sessions. Filter by fitness track and book your spot instantly. Seats are limited to guarantee focused trainer supervision.</p>
+      </div>
+
+      <div class="scheduler-container">
+        <div class="scheduler-filters">
+          <div class="filter-buttons">
+            <button class="btn-filter active" data-filter="all">All Tracks</button>
+            <button class="btn-filter" data-filter="hiit">HIIT Cardio</button>
+            <button class="btn-filter" data-filter="strength">Strength</button>
+            <button class="btn-filter" data-filter="yoga">Yoga & Flow</button>
+            <button class="btn-filter" data-filter="cardio">Spin & Cycle</button>
+          </div>
+          <span style="font-size: 0.9rem; color: var(--text-muted);">
+            <i class="far fa-calendar-alt"></i> Today's Schedule (Africa/Nairobi Time)
+          </span>
+        </div>
+
+        <div id="class-schedule-grid" class="schedule-grid">
+          <!-- Dynamically populated via js/scheduler.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Membership customizer Section -->
+    <section id="pricing">
+      <div class="section-header">
+        <span class="class-tag">Flexible Membership</span>
+        <h2 style="margin-top: 1rem;">Calculate Your <span>Perfect Plan</span></h2>
+        <p>No hidden fees. Select your baseline membership tier and check any premium addons to design your personalized NewZone pack. Check out instantly via M-Pesa.</p>
+      </div>
+
+      <div class="pricing-container">
+        <div class="pricing-customizer glass-card">
+          <h3>Choose Base Tier</h3>
+          <p>Select a baseline duration plan that matches your schedule commitment.</p>
+          
+          <div class="plan-selector">
+            <div class="plan-option selected">
+              <label class="plan-radio-label">
+                <input type="radio" name="membership-tier" value="4500" data-name="Standard Monthly" checked class="plan-radio">
+                Monthly Pass
+              </label>
+              <span class="plan-option-price">KES 4,500/mo</span>
+            </div>
+            <div class="plan-option">
+              <label class="plan-radio-label">
+                <input type="radio" name="membership-tier" value="11500" data-name="Quarterly Core">
+                3-Month Pass
+              </label>
+              <span class="plan-option-price">KES 11,500/pkg</span>
+            </div>
+            <div class="plan-option">
+              <label class="plan-radio-label">
+                <input type="radio" name="membership-tier" value="38000" data-name="VIP Elite Annual">
+                Annual VIP Pass
+              </label>
+              <span class="plan-option-price">KES 38,000/yr</span>
+            </div>
+          </div>
+
+          <div class="addons-section">
+            <h4>Customize Add-ons (Upsells)</h4>
+            <div class="addons-grid">
+              <div class="addon-card">
+                <div class="addon-info">
+                  <span class="addon-title">Personal Coach</span>
+                  <span class="addon-price">+ KES 3,000/mo</span>
+                </div>
+                <input type="checkbox" value="3000" data-name="Personal Coach Upgrade" class="addon-checkbox">
+              </div>
+              <div class="addon-card">
+                <div class="addon-info">
+                  <span class="addon-title">Dietary Plan</span>
+                  <span class="addon-price">+ KES 1,500/mo</span>
+                </div>
+                <input type="checkbox" value="1500" data-name="Custom Nutrition Track" class="addon-checkbox">
+              </div>
+              <div class="addon-card">
+                <div class="addon-info">
+                  <span class="addon-title">Sauna & Spa Access</span>
+                  <span class="addon-price">+ KES 2,000/mo</span>
+                </div>
+                <input type="checkbox" value="2000" data-name="Sauna & Spa Entry" class="addon-checkbox">
+              </div>
+              <div class="addon-card">
+                <div class="addon-info">
+                  <span class="addon-title">Locker & Towel Service</span>
+                  <span class="addon-price">+ KES 500/mo</span>
+                </div>
+                <input type="checkbox" value="500" data-name="Premium Locker Service" class="addon-checkbox">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky pricing summary card -->
+        <div class="pricing-summary glass-card" style="border-color: rgba(0, 243, 255, 0.2);">
+          <h3 class="summary-title">Order Breakdown</h3>
+          
+          <div id="summary-items-list" class="summary-list">
+            <!-- Dynamically populated in js/app.js -->
+          </div>
+          
+          <div class="summary-item total">
+            <span>Total Price</span>
+            <span id="summary-total-price">KES 4,500</span>
+          </div>
+          
+          <button id="membership-checkout-btn" class="btn btn-primary w-100" style="width: 100%; margin-top: 2rem; padding: 1rem 0;">
+            <i class="fas fa-wallet" style="margin-right:0.5rem;"></i> Pay Instantly with M-Pesa
+          </button>
+          
+          <p style="text-align:center; font-size:0.75rem; color:var(--text-muted); margin-top:1rem;">
+            <i class="fas fa-lock"></i> Securely processed via Safaricom Daraja API
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI Calculator & Lead Generator -->
+    <section id="leads" style="background-color: #0b0f17;">
+      <div class="calculator-container">
+        
+        <!-- BMI interactive form -->
+        <div class="calculator-card glass-card">
+          <h3>Check Your <span>Fitness Zone</span></h3>
+          <p>Enter your physiological parameters below to check your Body Mass Index (BMI) and discover your recommended exercise track.</p>
+          
+          <form id="bmi-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="calc-height">Height (cm)</label>
+                <input type="number" id="calc-height" required placeholder="e.g. 175" min="100" max="250" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="calc-weight">Weight (kg)</label>
+                <input type="number" id="calc-weight" required placeholder="e.g. 70" min="30" max="250" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="calc-age">Age</label>
+                <input type="number" id="calc-age" required placeholder="e.g. 25" min="10" max="100" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="calc-gender">Gender</label>
+                <select id="calc-gender" class="form-control">
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-outline-neon w-100" style="width: 100%">Calculate BMI</button>
+          </form>
+
+          <!-- Dynamic BMI output -->
+          <div id="bmi-result-panel" class="bmi-result-panel">
+            <div class="bmi-metrics">
+              <div>
+                <span class="bmi-num" id="bmi-val">22.8</span>
+                <div class="bmi-label" id="bmi-label">Normal</div>
+              </div>
+            </div>
+            <div class="bmi-status-bar">
+              <div class="bmi-bar-indicator" id="bmi-bar-indicator"></div>
+            </div>
+            <div class="bmi-advice" id="bmi-advice"></div>
+          </div>
+        </div>
+
+        <!-- Warm Lead Capture Call-To-Action -->
+        <div class="lead-gift-card">
+          <div class="gift-icon"><i class="fas fa-gift"></i></div>
+          <h3>Claim Free Fitness Blueprint</h3>
+          <p>Get a customized 3-Day Nutrition and Workout PDF plan sent straight to your email. Kickstart your transformation today.</p>
+          
+          <form id="lead-form" style="text-align: left; display:flex; flex-direction:column; gap:1.2rem; width:100%;">
+            <div class="form-group">
+              <label for="lead-name">Your Full Name</label>
+              <input type="text" id="lead-name" required placeholder="e.g. Kipchoge Keino" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="lead-email">Email Address</label>
+              <input type="email" id="lead-email" required placeholder="e.g. kipchoge@domain.com" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="lead-phone">M-Pesa Number</label>
+              <input type="tel" id="lead-phone" required placeholder="e.g. 0712345678" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="lead-goal">Your Core Goal</label>
+              <select id="lead-goal" class="form-control">
+                <option value="weight-loss">Weight Loss / Tone Up</option>
+                <option value="strength">Muscle Build / Strength</option>
+                <option value="cardio">Aerobic Endurance / Running</option>
+                <option value="flexibility">Flexibility / Stress Management</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary w-100" style="width: 100%; padding: 0.8rem 0; margin-top: 1rem;">
+              Send Guide To My Inbox
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Coaches / Team Gallery -->
+    <section id="trainers">
+      <div class="section-header">
+        <span class="class-tag" style="background: rgba(157, 78, 221, 0.1); color: var(--accent-purple); border-color: rgba(157, 78, 221, 0.2);">Expert Coaches</span>
+        <h2 style="margin-top: 1rem;">Train With The <span>Masters</span></h2>
+        <p>Meet our certified team of international conditioning coaches and nutrition experts, dedicated to guiding you step-by-step.</p>
+      </div>
+
+      <div class="trainers-grid">
+        <!-- Trainer 1 -->
+        <div class="trainer-card">
+          <div class="trainer-photo-container">
+            <img src="assets/trainer-1.jpg" alt="Coach Amani" class="trainer-photo">
+          </div>
+          <div class="trainer-info">
+            <span class="trainer-tag">HIIT & Strength Lead</span>
+            <h3>Coach Amani</h3>
+            <span class="trainer-specialty">CrossFit L2 | Kettlebell Specialist</span>
+            <p class="trainer-bio">Amani is a passionate weight trainer with over 8 years of strength-conditioning experience in East Africa. She specializes in body transformations and building functional joint longevity.</p>
+            <div class="trainer-socials">
+              <a href="#" class="trainer-social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="trainer-social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="trainer-social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 2 -->
+        <div class="trainer-card">
+          <div class="trainer-photo-container">
+            <img src="assets/trainer-2.jpg" alt="Trainer Wanjiku" class="trainer-photo">
+          </div>
+          <div class="trainer-info">
+            <span class="trainer-tag">Cardio & Yoga Specialist</span>
+            <h3>Trainer Wanjiku</h3>
+            <span class="trainer-specialty">RYT 500 Yoga | Endurance Coach</span>
+            <p class="trainer-bio">Wanjiku designs athletic cardio flows that challenge cardiovascular limits while enhancing postural core alignment. She guides members with science-based fat-burn models.</p>
+            <div class="trainer-socials">
+              <a href="#" class="trainer-social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="trainer-social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="trainer-social-link"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" style="background-color:#07090e; border-top:1px solid rgba(255,255,255,0.03); padding-bottom: 2rem;">
+      <div class="section-header" style="margin-bottom: 3.5rem;">
+        <span class="class-tag">Find Us</span>
+        <h2 style="margin-top: 1rem;">Visit The <span>NewZone</span></h2>
+        <p>Drop by for a premium protein shake at our juice bar and tour our high-end facilities.</p>
+      </div>
+
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4><span>NEW</span>ZONE</h4>
+            <p>Nairobi's elite fitness sanctuary. Empowering members through scientific strength-building, luxury recovery, and premium workout space.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-circle"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-circle"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Philosophy</a></li>
+              <li><a href="#classes">Class Schedule</a></li>
+              <li><a href="#pricing">Membership Rates</a></li>
+              <li><a href="#trainers">Expert Coaches</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col">
+            <h4>Gym Schedules</h4>
+            <ul class="footer-links" style="color:var(--text-secondary); font-size:0.9rem;">
+              <li style="display:flex; justify-content:space-between;"><span>Mon - Fri:</span> <strong style="color:var(--text-primary)">5:00 AM - 10:00 PM</strong></li>
+              <li style="display:flex; justify-content:space-between;"><span>Saturday:</span> <strong style="color:var(--text-primary)">6:00 AM - 8:00 PM</strong></li>
+              <li style="display:flex; justify-content:space-between;"><span>Sunday:</span> <strong style="color:var(--text-primary)">8:00 AM - 4:00 PM</strong></li>
+              <li style="display:flex; justify-content:space-between;"><span>Holidays:</span> <strong style="color:var(--accent-neon)">Closed</strong></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <div class="footer-contact">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>4th Floor, Peak Plaza, Kilimani, Nairobi, Kenya</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+254 712 345 678 / +254 799 999 888</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@newzonefitness.co.ke</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 NewZone Fitness Club. All Rights Reserved. Designed for Nairobi fitness excellence.</p>
+          <div style="display:flex; gap:1.5rem;">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+  </div>
+
+  <!-- ============================================== -->
+  <!-- BACK-END ADMINISTRATIVE DEMONSTRATION VIEW -->
+  <!-- ============================================== -->
+  <div id="admin-dashboard-view" class="admin-dashboard-view">
+    <div class="admin-container">
+      <div class="admin-header-row">
+        <div class="admin-title">
+          <h2><span>NewZone</span> Manager Panel</h2>
+          <p>Real-time analytics, booking logs, and active M-Pesa payment receipts.</p>
+        </div>
+        <div style="background: rgba(204, 255, 0, 0.1); border: 1px solid var(--accent-neon); color: var(--accent-neon); padding: 0.5rem 1rem; border-radius: var(--radius-md); font-size: 0.8rem; font-weight: 700;">
+          <i class="fas fa-signal"></i> LIVE DARAJA SYNC ACTIVE
+        </div>
+      </div>
+
+      <!-- Quick Metrics Counters -->
+      <div class="admin-stats-grid">
+        <div class="admin-stat-card glass-card">
+          <span class="admin-stat-label">Total Monthly Sales</span>
+          <div class="admin-stat-val neon" id="admin-stat-revenue">KES 245,000</div>
+          <span class="admin-stat-trend up">14.2% vs last week</span>
+        </div>
+        <div class="admin-stat-card glass-card">
+          <span class="admin-stat-label">Active Members</span>
+          <div class="admin-stat-val" id="admin-stat-members">188</div>
+          <span class="admin-stat-trend up">8.4% growth</span>
+        </div>
+        <div class="admin-stat-card glass-card">
+          <span class="admin-stat-label">Class Bookings</span>
+          <div class="admin-stat-val cyan" id="admin-stat-bookings">42</div>
+          <span class="admin-stat-trend up">22.1% this week</span>
+        </div>
+        <div class="admin-stat-card glass-card">
+          <span class="admin-stat-label">Leads Captured</span>
+          <div class="admin-stat-val" id="admin-stat-leads">2</div>
+          <span class="admin-stat-trend up">18.5% conversion</span>
+        </div>
+      </div>
+
+      <!-- Split Table sections -->
+      <div class="admin-data-grid">
+        <!-- Live Payment transactions table -->
+        <div class="admin-table-card glass-card">
+          <h3>Recent M-Pesa Payments <span class="table-badge">Daraja API Push Log</span></h3>
+          <div class="admin-table-wrapper">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Trans Code</th>
+                  <th>Plan Purchased</th>
+                  <th>Client Phone</th>
+                  <th>Amount</th>
+                  <th>Time</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="admin-tx-table-body">
+                <!-- Dynamically populated in js/app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Leads listing table -->
+        <div class="admin-table-card glass-card" style="border-color: rgba(157, 78, 221, 0.2);">
+          <h3>Warm Fitness Leads <span class="table-badge" style="background:rgba(157,78,221,0.1); color:var(--accent-purple);">Target List</span></h3>
+          <div class="admin-table-wrapper">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Contact Info</th>
+                  <th>Phone</th>
+                  <th>Fitness Goal</th>
+                  <th>Captured</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="admin-lead-table-body">
+                <!-- Dynamically populated in js/app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- SAFARICOM M-PESA CHECKOUT PORTAL MODAL -->
+  <!-- ============================================== -->
+  <div id="payment-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      
+      <div class="mpesa-container">
+        
+        <!-- STEP 1: Enter M-Pesa mobile number -->
+        <div id="payment-step-form" class="payment-step active">
+          <div class="mpesa-header">
+            <div class="mpesa-logo">M-PESA</div>
+            <p>Direct Safaricom Mobile Payment checkout</p>
+          </div>
+          
+          <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-md); padding: 1.2rem; margin-bottom: 1.5rem;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-size:0.9rem;">
+              <span style="color:var(--text-secondary)">Purchase Item:</span>
+              <strong id="modal-checkout-name" style="color:var(--text-primary)">VIP Elite Plan</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:0.8rem; font-size:0.8rem; color:var(--text-muted);">
+              <span>Details:</span>
+              <span id="modal-checkout-details" style="text-align:right;">Unlimited Pass + Personal Trainer</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-top:1px solid rgba(255, 255, 255, 0.05); padding-top:0.8rem;">
+              <span style="font-weight:700;">Amount Payable:</span>
+              <strong id="modal-checkout-price" style="color:var(--accent-neon); font-size:1.1rem;">KES 12,000</strong>
+            </div>
+          </div>
+
+          <form class="mpesa-prompt-form">
+            <div class="form-group">
+              <label for="mpesa-phone">Safaricom Mobile Number</label>
+              <div class="phone-input-wrapper">
+                <span class="phone-prefix">+254</span>
+                <input type="tel" id="mpesa-phone" required placeholder="e.g. 0712345678" class="form-control phone-input">
+              </div>
+              <span style="font-size:0.75rem; color:var(--text-muted); margin-top:0.2rem;">
+                Ensure your Safaricom SIM card is active in your phone to receive the prompt.
+              </span>
+            </div>
+            
+            <button type="submit" id="checkout-submit-btn" class="btn btn-primary" style="width: 100%; padding: 0.9rem 0; margin-top: 1rem;">
+              Initiate STK Push Prompt
+            </button>
+          </form>
+        </div>
+
+        <!-- STEP 2: Phone screen simulator with Safaricom PIN dialogue -->
+        <div id="payment-step-phone" class="payment-step">
+          <div class="mpesa-header" style="margin-bottom: 0.5rem;">
+            <div class="mpesa-logo">STK Push <span>Simulation</span></div>
+            <p>Simulating phone request for mobile number <strong id="stk-phone-display" style="color:var(--accent-cyan);">+254 712 345 678</strong></p>
+          </div>
+          
+          <div class="phone-mockup">
+            <div class="phone-screen">
+              
+              <!-- Safaricom Prompt Window -->
+              <div id="stk-push-prompt" class="stk-push-prompt">
+                <div class="stk-title">M-PESA</div>
+                <div class="stk-desc" id="stk-desc">Do you want to pay KES 4,500 to NEWZONE FITNESS CLUB? Enter PIN:</div>
+                
+                <div class="stk-pin-input-group">
+                  <span class="pin-dot"></span>
+                  <span class="pin-dot"></span>
+                  <span class="pin-dot"></span>
+                  <span class="pin-dot"></span>
+                </div>
+                
+                <div class="stk-keypad">
+                  <button class="keypad-btn" data-key="1">1</button>
+                  <button class="keypad-btn" data-key="2">2</button>
+                  <button class="keypad-btn" data-key="3">3</button>
+                  <button class="keypad-btn" data-key="4">4</button>
+                  <button class="keypad-btn" data-key="5">5</button>
+                  <button class="keypad-btn" data-key="6">6</button>
+                  <button class="keypad-btn" data-key="7">7</button>
+                  <button class="keypad-btn" data-key="8">8</button>
+                  <button class="keypad-btn" data-key="9">9</button>
+                  <button class="keypad-btn" data-key="clear"><i class="fas fa-backspace"></i></button>
+                  <button class="keypad-btn" data-key="0">0</button>
+                </div>
+                
+                <div class="stk-actions">
+                  <button class="stk-btn stk-btn-cancel">Cancel</button>
+                  <button class="stk-btn stk-btn-ok">Send</button>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Success checkout screen with dynamic Safaricom Receipt -->
+        <div id="payment-step-success" class="payment-step text-center" style="text-align: center;">
+          <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+            <div class="status-success-icon"><i class="fas fa-check"></i></div>
+            <h3 style="font-size: 1.6rem; text-transform: uppercase; margin-bottom: 0.5rem; color: var(--accent-neon);">
+              Payment Successful!
+            </h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 320px;">
+              Your Safaricom Daraja STK Push transaction was authorized. Welcome to the NewZone!
+            </p>
+            
+            <div class="receipt-card">
+              <div style="font-weight:900; color: #4faf4e; font-size: 0.95rem; margin-bottom: 0.8rem; border-bottom: 1px dashed rgba(255,255,255,0.08); padding-bottom: 0.5rem;">
+                M-PESA RECEIPT
+              </div>
+              <div class="receipt-row">
+                <span>Receipt Number:</span>
+                <span class="receipt-val" id="receipt-tx-code" style="font-family:monospace; color:var(--accent-cyan);">PKJ38D1H9S</span>
+              </div>
+              <div class="receipt-row">
+                <span>Paid To:</span>
+                <span class="receipt-val">NEWZONE FITNESS CLUB</span>
+              </div>
+              <div class="receipt-row">
+                <span>Amount:</span>
+                <span class="receipt-val" id="receipt-amount" style="color:var(--accent-neon);">KES 4,500.00</span>
+              </div>
+              <div class="receipt-row">
+                <span>Phone Account:</span>
+                <span class="receipt-val" id="receipt-phone">0712345678</span>
+              </div>
+              <div class="receipt-row">
+                <span>Timestamp:</span>
+                <span class="receipt-val" id="receipt-date">23/07/2026 22:25:34</span>
+              </div>
+            </div>
+            
+            <button class="btn btn-outline-neon" style="margin-top: 1.8rem; width: 100%;" onclick="paymentGateway.closeModal()">
+              Close & Start Training
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Controllers -->
+  <script src="js/scheduler.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
